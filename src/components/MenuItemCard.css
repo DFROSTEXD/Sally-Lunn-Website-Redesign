@@ -1,0 +1,23 @@
+.menu-item-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.menu-item-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 2px solid var(--color-dark-olive);
+  border-radius: var(--radius-md);
+}
+
+.menu-item-card h3 {
+  margin-bottom: 0;
+  font-size: 1.1rem;
+}
+
+.menu-item-card p {
+  margin-bottom: 0;
+  font-size: 1rem;
+}

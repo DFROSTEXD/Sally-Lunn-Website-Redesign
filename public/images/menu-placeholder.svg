@@ -1,0 +1,35 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#d9dcc8"/>
+
+  <circle
+    cx="150"
+    cy="145"
+    r="90"
+    fill="#ffffff"
+    opacity="0.45"
+  />
+
+  <path
+    d="M75 145 Q150 125 225 145 L210 205 Q150 230 90 205 Z"
+    fill="#707746"
+  />
+
+  <ellipse
+    cx="150"
+    cy="145"
+    rx="75"
+    ry="20"
+    fill="#4b511d"
+  />
+
+  <path
+    d="M115 125 Q105 105 120 90
+       M150 125 Q140 105 155 85
+       M185 125 Q175 105 190 90"
+    fill="none"
+    stroke="#707746"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+</svg>

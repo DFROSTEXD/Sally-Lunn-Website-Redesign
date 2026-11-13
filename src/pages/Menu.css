@@ -1,0 +1,14 @@
+.menu-layout {
+  padding-top: 3rem;
+}
+
+.menu-introduction h1 {
+  font-size: var(--heading-lg);
+  text-align: center;
+  margin: var(--space-xl) 0;
+}
+
+.menu-introduction p {
+  text-align: center;
+  margin-bottom: var(--space-3xl);
+}

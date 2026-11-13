@@ -1,0 +1,15 @@
+.menu-category {
+  margin-bottom: 3rem;
+}
+
+.menu-category h2 {
+  font-size: var(--heading-md);
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.menu-item-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}

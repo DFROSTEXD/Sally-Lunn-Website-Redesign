@@ -1,0 +1,21 @@
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-field label {
+  font-size: 1rem;
+  color: var(--color-dark-olive);
+}
+
+.form-field input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 2px solid var(--color-dark-olive);
+  border-radius: var(--radius-md);
+  background-color: transparent;
+  color: var(--color-dark-olive);
+  font-size: 1rem;
+}

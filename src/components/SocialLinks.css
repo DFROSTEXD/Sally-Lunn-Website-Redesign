@@ -1,0 +1,23 @@
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+
+  padding: 2rem 1rem;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--color-dark-olive);
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.social-links a:hover {
+  color: var(--color-olive);
+}

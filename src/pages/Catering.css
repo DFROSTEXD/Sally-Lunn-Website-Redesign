@@ -1,0 +1,18 @@
+.catering-layout {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.catering-introduction {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.catering-introduction h1 {
+  font-size: 2rem;
+  color: var(--color-dark-olive);
+}
+
+.catering-introduction p {
+  font-size: 1.2rem;
+}

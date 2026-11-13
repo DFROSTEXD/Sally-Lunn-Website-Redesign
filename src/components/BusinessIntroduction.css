@@ -1,0 +1,30 @@
+.business-introduction {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  padding: 4rem 1rem 1rem;
+  gap: 4rem;
+}
+
+.business-introduction p {
+  max-width: 1200px;
+  font-size: 1.8rem;
+  line-height: 1.25;
+  color: var(--color-dark-olive);
+}
+
+/* View Menu button */
+.menu-button {
+  display: inline-block;
+
+  padding: 1rem 2.5rem;
+
+  border: 3px solid var(--color-dark-olive);
+  border-radius: 20px;
+
+  color: var(--color-dark-olive);
+  text-decoration: none;
+  font-size: 1.5rem;
+}

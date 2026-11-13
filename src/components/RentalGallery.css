@@ -1,0 +1,15 @@
+.rental-gallery {
+  width: 100%;
+  height: 250px;
+  border: 2px solid var(--color-dark-olive);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.rental-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}

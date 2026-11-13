@@ -1,0 +1,38 @@
+.rentals-layout {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.rentals-introduction {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.rentals-introduction h1 {
+  font-size: 2rem;
+  color: var(--color-dark-olive);
+  margin-bottom: 2rem;
+}
+
+.rentals-introduction p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.rentals-order-button {
+  display: block;
+  width: 12rem;
+  margin: 3rem auto 0;
+  padding: 0.75rem 1rem;
+  border: 3px solid var(--color-dark-olive);
+  border-radius: 1rem;
+  background-color: transparent;
+  color: var(--color-dark-olive);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.rentals-order-button:hover {
+  background-color: var(--color-dark-olive);
+  color: var(--color-white);
+}

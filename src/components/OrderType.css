@@ -1,0 +1,56 @@
+.order-type {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.order-options {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 25.5rem;
+}
+
+.order-options button {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0.75rem 0.5rem;
+  border: 2px solid var(--color-dark-olive);
+  border-radius: var(--radius-md);
+  background-color: transparent;
+  color: var(--color-dark-olive);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.order-options button.selected {
+  background-color: var(--color-dark-olive);
+  color: var(--color-white);
+}
+
+.order-submit {
+  align-self: center;
+  width: 12rem;
+  padding: 0.75rem 1rem;
+  border: 3px solid var(--color-dark-olive);
+  border-radius: 1rem;
+  background-color: transparent;
+  color: var(--color-dark-olive);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.order-submit:hover {
+  background-color: var(--color-dark-olive);
+  color: var(--color-white);
+}
+
+.delivery-form-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+  max-width: 650px;
+}

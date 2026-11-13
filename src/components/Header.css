@@ -1,0 +1,123 @@
+
+/* =================================
+   SALLY LUNN HEADER
+================================= */
+
+header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+
+  width: 100%;
+  padding: 1.5rem 3rem;
+  gap: 1.5rem;
+
+  background-color: var(--color-olive);
+}
+
+/* Centered logo */
+.site-logo {
+  grid-column: 2;
+  justify-self: center;
+
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text-inverse);
+  text-decoration: none;
+}
+
+/* Desktop navigation */
+.nav-left {
+  grid-column: 1;
+  justify-self: end;
+
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-right {
+  grid-column: 3;
+  justify-self: start;
+
+  display: flex;
+  gap: 2rem;
+}
+
+/* Navigation links */
+header nav a {
+  color: var(--color-text-inverse);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Hide mobile navigation on desktop */
+.mobile-nav {
+  display: none;
+}
+
+/* Hide hamburger by default */
+.menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  color: var(--color-text-inverse);
+  font-size: 1.75rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 6px;
+
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Mouse interaction */
+.menu-toggle:hover {
+  background-color: var(--color-dark-olive);
+  transform: scale(1.05);
+}
+
+/* Keyboard accessibility */
+.menu-toggle:focus-visible {
+  outline: 2px solid var(--color-white);
+  outline-offset: 3px;
+}
+
+/* =================================
+   MOBILE NAVIGATION
+================================= */
+
+@media (max-width: 768px) {
+
+  header {
+    grid-template-columns: 1fr auto;
+    padding: 1.5rem;
+  }
+
+  .nav-left,
+  .nav-right {
+    display: none;
+  }
+
+  .site-logo {
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  .menu-toggle {
+    display: block;
+    grid-column: 2;
+    justify-self: end;
+  }
+
+  .mobile-nav {
+    grid-column: 1 / -1;
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    padding-top: 1rem;
+  }
+
+  .mobile-nav.nav-open {
+    display: flex;
+  }
+}
