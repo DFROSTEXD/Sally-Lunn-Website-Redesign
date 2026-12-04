@@ -19,13 +19,13 @@ function Menu() {
       </section>
 
       <MenuCategory
-        title="Soups"
-        items={menuItems.soups}
+        title="Teas"
+        items={menuItems.teas}
       />
 
       <MenuCategory
-        title="Teas"
-        items={menuItems.teas}
+        title="Soups"
+        items={menuItems.soups}
       />
 
       <MenuCategory
