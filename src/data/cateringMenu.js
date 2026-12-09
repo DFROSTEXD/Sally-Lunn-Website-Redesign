@@ -66,6 +66,3 @@ const cateringMenu = {
 }
 
 export default cateringMenu;
-
-
-    
