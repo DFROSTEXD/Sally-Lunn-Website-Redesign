@@ -19,8 +19,9 @@ function Menu() {
         </p>
       </section>
 
-      <Link to="/inner-Menu">Full Menu</Link>
-
+    <div className="full-menu-wrapper">
+      <Link to="/inner-menu" className="full-menu-link">Full Menu</Link>
+    </div>
       <MenuCategory
         title="Teas"
         items={menuItems.teas}

@@ -5,7 +5,7 @@ import './innerMenu.css'
 function InnerMenu() {
   return (
     <PageContainer maxWidth="1200px" className="inner-menu-layout">
-      <h1>Inner Menu</h1>
+      <h1>Menu</h1>
       {Object.keys(innerMenu).map((category) => (
         <section key={category}>
           <h2>-{category}-</h2>
