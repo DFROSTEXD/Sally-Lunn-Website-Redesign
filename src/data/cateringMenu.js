@@ -45,7 +45,7 @@ const cateringMenu = {
     ],
 
     FromTheOven: [
-        { id: 1, name: "Quiche", prices: {Medium: 15.00, Large: 35.00, Slice: 9.50}, amount: {Medium: "6 slices", Large: "14 slices"}, description: "Available flavors are: Spinach & Mozzarella, Vegetable & Cheddar, Tomato & Cheddar, Tomato & Mozzarella, Broccoli & Cheddar, Bacon & Cheddar, Ham & Swiss, Ham & Cheddar, Portabella Mushroom & Swiss, Portabella Mushroom & Bacon & Swiss, Turkey & Fuji apple & Smoked Gouda, Asparagus & Mascarpone, Zucchini & Swiss, Brie & Ham & Walnut, Seafood (subject to market price), Quiche Lorraine. Other flavors made to order." },
+        { id: 1, name: "Quiche", description: "Available flavors are: Spinach & Mozzarella, Vegetable & Cheddar, Tomato & Cheddar, Tomato & Mozzarella, Broccoli & Cheddar, Bacon & Cheddar, Ham & Swiss, Ham & Cheddar, Portabella Mushroom & Swiss, Portabella Mushroom & Bacon & Swiss, Turkey & Fuji apple & Smoked Gouda, Asparagus & Mascarpone, Zucchini & Swiss, Brie & Ham & Walnut, Seafood (subject to market price), Quiche Lorraine. Other flavors made to order. Medium: 15.00, Large: 35.00, Slice: 9.50. Medium: 6 slices, Large: 14 slices."},
         { id: 2, name: "Chicken Pot Pie", price: 14.00 },
         { id: 3, name: "Beef Wellington", price: "Varies"},
         { id: 4, name: "Vegetable Bake", price: 10.50 },
