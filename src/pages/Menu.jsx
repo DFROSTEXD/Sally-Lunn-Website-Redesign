@@ -2,6 +2,7 @@ import PageContainer from '../components/PageContainer.jsx'
 import MenuCategory from '../components/MenuCategory.jsx'
 import menuItems from '../data/menuItems.js'
 import SocialLinks from '../components/SocialLinks.jsx'
+import { Link } from 'react-router'
 import './Menu.css'
 
 function Menu() {
@@ -17,6 +18,8 @@ function Menu() {
           fresh from the oven!
         </p>
       </section>
+
+      <Link to="/inner-Menu">Full Menu</Link>
 
       <MenuCategory
         title="Teas"
